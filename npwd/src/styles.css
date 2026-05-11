@@ -1,0 +1,143 @@
+/* styles.css — Paleta CFBR (laranja #C75B12 sobre bege #FAF3E8). Mobile-first. */
+
+:root {
+  --cfbr-orange: #C75B12;
+  --cfbr-orange-dark: #9c4308;
+  --cfbr-bg: #FAF3E8;
+  --cfbr-fg: #2b1f15;
+  --cfbr-muted: #6b5b4a;
+  --cfbr-card: #ffffff;
+  --cfbr-border: #e6d8c2;
+}
+
+* { box-sizing: border-box; }
+
+.cfbr-app {
+  font-family: Arial, system-ui, sans-serif;
+  background: var(--cfbr-bg);
+  color: var(--cfbr-fg);
+  min-height: 100%;
+  padding: 12px;
+}
+
+.cfbr-header h1 {
+  margin: 0 0 12px 0;
+  color: var(--cfbr-orange);
+  font-size: 1.4rem;
+  text-align: center;
+  letter-spacing: 0.5px;
+}
+
+.cfbr-section h2 {
+  margin: 8px 0 12px;
+  font-size: 1.05rem;
+  color: var(--cfbr-orange-dark);
+  border-bottom: 2px solid var(--cfbr-orange);
+  padding-bottom: 4px;
+}
+
+.cfbr-section h3 {
+  margin: 12px 0 6px;
+  font-size: 0.95rem;
+  color: var(--cfbr-orange-dark);
+}
+
+.cfbr-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px 0;
+  border-bottom: 1px dashed var(--cfbr-border);
+  font-size: 0.92rem;
+}
+
+.cfbr-card {
+  background: var(--cfbr-card);
+  border: 1px solid var(--cfbr-border);
+  border-left: 4px solid var(--cfbr-orange);
+  border-radius: 8px;
+  padding: 10px 12px;
+  margin: 10px 0;
+  font-size: 0.9rem;
+  line-height: 1.45;
+}
+
+.cfbr-card p { margin: 4px 0; }
+
+.cfbr-offer {
+  border-left-color: #d62828;
+  animation: pulse 1.6s ease-in-out infinite;
+}
+
+@keyframes pulse {
+  0%, 100% { box-shadow: 0 0 0 0 rgba(214, 40, 40, 0.4); }
+  50%      { box-shadow: 0 0 0 6px rgba(214, 40, 40, 0); }
+}
+
+.cfbr-actions {
+  display: flex;
+  gap: 8px;
+  margin-top: 8px;
+}
+
+.cfbr-btn-primary,
+.cfbr-btn-secondary,
+.cfbr-btn-link,
+.cfbr-toggle {
+  font-family: inherit;
+  font-size: 0.95rem;
+  border-radius: 6px;
+  padding: 10px 14px;
+  cursor: pointer;
+  border: none;
+  font-weight: 600;
+  transition: filter 120ms ease;
+}
+.cfbr-btn-primary:hover,
+.cfbr-btn-secondary:hover,
+.cfbr-toggle:hover { filter: brightness(0.95); }
+
+.cfbr-btn-primary {
+  background: var(--cfbr-orange);
+  color: #fff;
+  width: 100%;
+  margin-top: 8px;
+}
+
+.cfbr-btn-secondary {
+  background: transparent;
+  color: var(--cfbr-orange-dark);
+  border: 2px solid var(--cfbr-orange);
+}
+
+.cfbr-btn-link {
+  background: transparent;
+  color: var(--cfbr-orange-dark);
+  text-decoration: underline;
+  padding: 0;
+}
+
+.cfbr-toggle.on  { background: #2e7d32; color: #fff; }
+.cfbr-toggle.off { background: #6b5b4a; color: #fff; }
+
+.cfbr-history {
+  list-style: none;
+  padding: 0;
+  margin: 6px 0 0;
+  max-height: 220px;
+  overflow-y: auto;
+}
+.cfbr-history li {
+  padding: 6px 4px;
+  border-bottom: 1px solid var(--cfbr-border);
+  font-size: 0.85rem;
+  color: var(--cfbr-muted);
+}
+
+.cfbr-loading {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+}
