@@ -1,0 +1,11 @@
+{
+  "id": "GUINCHO",
+  "nameLocale": "Guincho C&F",
+  "icon": "icon.png",
+  "color": "#C75B12",
+  "backgroundColor": "#FAF3E8",
+  "url": "src/App.tsx",
+  "description": "App oficial CFBR — Solicite ou ofereça serviço de guincho.",
+  "developer": "CFBR — Carburados e Forjados Brasil",
+  "version": "1.0.0"
+}
